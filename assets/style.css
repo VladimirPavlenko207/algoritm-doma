@@ -165,5 +165,6 @@ table.spec{font-size:15px}table.spec th,table.spec td{padding:9px 10px 9px 0;bor
 .tank-l{font-size:.85em;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.8}
 .tank b{font-size:1.9em;line-height:1.15}
 .stl td:last-child input{width:5.5em}
-.stl .ck{display:flex;gap:.5em;align-items:center;font-weight:600}
+.stl .ck{display:flex;gap:.5em;align-items:center;justify-content:flex-start;font-weight:600}
+.stl .ck input{width:auto;flex:none;margin:0}
 .stl .muted{display:block;margin-left:1.6em}
